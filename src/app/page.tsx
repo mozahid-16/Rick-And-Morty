@@ -1,11 +1,11 @@
 
-import bgImage from "../../public/assets/home-background.svg"
 
 export default function Home() {
   return (
-    <div  className="min-h-screen bg-cover bg-center"
-      style={{ backgroundImage: `url(${bgImage})` }}>
-        <h2 style={{ fontFamily: 'var(--font-tt-travels)' }}>hello</h2>
+    <div  className="min-h-screen bg-cover bg-center">
+
+      <h1 className="font-tttravels">This is TT Travels</h1>
+<p className="font-primary">This is Poppins (default)</p>
       
     </div>
   );

@@ -1,17 +1,32 @@
-@import "tailwindcss";
+/*
+  Link your JavaScript configuration file.
+  Note: Adjust the relative path if needed.
+*/
+@config "../../tailwind.config.js";
 
-:root {
-  --background: #191D29;
-  --foreground: #14D9E5;
-  
+/* Import Tailwind's base, components, and utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "TT Travels";
+  src: url("/fonts/TT_Travel_Regular.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
 }
 
-@theme inline {
+/* :root {
+  --background: #ffffff;
+  --foreground: #171717;
+} */
+
+/* @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-   --font-sans: 'Poppins', sans-serif;
-    --font-tt-travels: "TT Travels", sans-serif;
-}
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+} */
 
 /* @media (prefers-color-scheme: dark) {
   :root {

@@ -1,18 +1,27 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
-import localFont from 'next/font/local';
+// import localFont from "next/font/local";
 
 const poppins = Poppins({
-  subsets: ["latin"],
+  variable: "--font-poppins",
   weight:"500",
-  variable: "--font-sans",
+  subsets: ["latin"],
 });
 
-const ttTravels = localFont({
-  src: '../../src/fonts/tt-travels.otf',
-  variable: '--font-tt-travels',
-});
+// const ttTravels = localFont({
+//   src: [
+//     {
+//       path: "../fonts/TT_Travel_Regular.otf",
+//       weight: "500",
+//       style: "normal",
+//     },
+    
+//   ],
+//   variable: "--font-ttTravels",
+// });
+
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -27,7 +36,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${poppins.variable} ${ttTravels.variable}  antialiased`}
+        
       >
         {children}
       </body>
